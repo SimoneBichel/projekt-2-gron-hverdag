@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forside test</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://use.typekit.net/rbw8mms.css">
+    <script src="https://kit.fontawesome.com/1a0dc98370.js" crossorigin="anonymous"></script>
+    <script src="js/navigation.js" defer></script>
+</head>
+
+
+<body>
+
+
+<!--Header-->
+
+    <header>
+
+        <!-- Logo -->
+        
+        <a href="index.html">
+            <img src="img/logo.png" alt="">
+        </a>
+
+        <!--Websidenavn-->
+            <h1 id="firma-navn">GRØN HVERDAG</h1>
+
+        <!-- Navigation -->
+            <nav>
+                <ul>
+                     <li><a href="index.html">Forside</a></li>
+                     <br>
+                     <li><a href="#">Kategorier</a></li>
+                     <br>
+                     <li><a href="i-køkkenet.html">I køkkenet</a></li>
+                     <br>
+                     <li><a href="#">Om os</a></li>
+                     <br>
+                     <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <button id="bars">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+    </header>
+
+
+<!--Main-->
+
+    <main id="side-forside">
+
+        <!--Hero-billede-->
+        <div>
+            <img id="hero-mobil" src="img/hero-mobil.jpeg" alt="">
+            <img id="hero" src="img/hero-forside.jpeg" alt="">
+        </div>
+
+
+        <!--Sprog og læs op sektion-->
+
+        <section id="container-sprog-laes-op">
+
+            <div>
+                <label class="visually-hidden" for="sprog">Sprog</label>
+                    <select id="sprog" name="select">
+                        <option value="0" selected disabled>Vælg sprog</option>
+                        <option value="1">Dansk</option>
+                        <option value="2">Engelsk</option>
+                    </select>
+                <img class="ikon-sprog-laes-op" src="img/sporg-ikon.svg" alt="">
+            </div>
+            
+            <div > <!--Display flex-->
+                <button id="readBtn" class="laes-op">Læs op</button>
+                <img class="ikon-sprog-laes-op" src="img/ikon-laes-op.svg" alt="">
+            </div>
+                
+        </section>
+
+
+        <!---Første sektion: øverst tekst--->
+
+        <section class="grid">
+
+            <div>
+                <h1>Din guide til en mere bæredygtig hverdag</h1>
+
+                <p>Det behøver ikke, at være svært at leve bæredygtig. Vi giver lettilgængelige guides og informationer til let at kunne gøre hverdagen mere grøn</p>
+            </div>
+            
+            <div>
+                <video controls autoplay loop src="video/forside-1.mp4"></video>
+            </div>
+
+        </section>
+
+    
+        <!---Anden sektion: (med katagori-knapperne)--->
+
+        <section>
+
+            <p><strong>Klik på en af de nedenstående grønne bokse for at se mere.</strong></p>
+
+            <div class="container-cta-gron-column">
+                
+                <button class="item-cta-gron"> 
+                    <a id="i-kokkenet-knap" href="i-køkkenet.html"><strong>I KØKKENET</strong> <br> Det grønne køkken, stop, madspild og diy rengøring.</a>
+                </button>
+
+                <button class="item-cta-gron"><strong>I GARDAROBEN</strong> <br> Genbrugsguld, upcykling og tips til salg.</button>
+
+                <button class="item-cta-gron"><strong>AFFALD</strong> <br> Nemme guides til hvordan du nemt fortere dit affald rigtigt.</button>
+
+                <button class="item-cta-gron"><strong>NETTET</strong> <br> Links til bæredygtige handelssider.</button>
+
+                <button class="item-cta-gron"><strong>GRØNNE FINGRE</strong> <br> Tips til groning i haven eller på altanen, m.m.</button>
+            </div>
+
+        </section>
+
+        <!--Tredje sektion: Tekst-box-->
+
+        <section class="grid">
+
+            <div id="container-forside-tekstbox">
+
+                <h2>Små skidt for en bedre <br> 
+                    og grønnere fremtid</h2> 
+
+                <br>
+
+                <p>Selv de små handlinger i hverdagen, skaber større og bedre mulighed for fremtiden. Ved at vælge en mere skånsom og klimabevist hverdag, hjælper du ikke kun dig selv, men også fremtiden for den nye generation.</p>
+
+            </div>
+
+                <div>
+                    <video controls autoplay loop src="video/forside-2.mp4"></video>
+                </div>
+
+        </section>
+
+        <div class="grid-50">
+                <div id="container-billederaekke-forside" class="container-billederaekke">
+                    <img src="img/familie-i-skov.jpg" alt="">
+                    <img src="img/barn.jpg" alt="">
+                </div>
+
+                <div>
+                    <img id="nederst-billede-forside" src="img/familie-i-have.jpg" alt="">
+                </div>
+        </div>
+
+
+        <div id="footer-layout"></div>
+
+
+    </main>
+
+
+<!--Footer-->
+
+    <footer>
+
+        <h1 id="firma-navn">GRØN HVERDAG</h1>
+
+        <div class="footer-knapper">
+
+            <button> 
+                <a id="footer-knap-kontakt" href="kontakt.html">Kontakt</a>
+            </button>
+
+            <button>Om os</button>
+
+        </div>
+
+        <!--SOME-->
+        <div id="container-some">
+            <h3><strong>FØLG OS PÅ</strong></h3>
+
+            <div id="some">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+        </div>
+
+        <div class="footer-nederst">
+
+            <p>© 2025 Grøn Hverdag. Designet af Grøn Hverdag</p>
+
+        </div>
+
+
+    </footer>
+    
+</body>
+
+
+</html>

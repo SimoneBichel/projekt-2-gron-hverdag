@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forside</title>
+    <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="https://use.typekit.net/rbw8mms.css">
+    <script src="https://kit.fontawesome.com/1a0dc98370.js" crossorigin="anonymous"></script>
+    <script src="js/navigation.js" defer></script>
+</head>
+
+
+<body>
+
+
+<!--Header-->
+
+    <header>
+
+        <!-- Logo -->
+
+        <a href="index.html">
+            <img src="img/logo.png" alt="">
+        </a>
+
+        <!--Websidenavn-->
+            <h1 id="firma-navn">GRØN HVERDAG</h1>
+
+        <!-- Navigation -->
+            <nav>
+                <ul>
+                     <li><a href="index.html">Forside</a></li>
+                     <br>
+                     <li><a href="#">Kategorier</a></li>
+                     <br>
+                     <li><a href="i-køkkenet.html">I køkkenet</a></li>
+                     <br>
+                     <li><a href="#">Om os</a></li>
+                     <br>
+                     <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <button id="bars">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+
+    </header>
+
+
+<!--Main-->
+
+    <main id="side-kontakt">
+
+        <!---Navigation hvilken side man er på--->
+        <nav class="nav">
+            <ul>
+                <li>
+                    <a href="index.html">Forside</a>
+                    /
+                    <a href="kontakt.html"> <strong>Kontakt</strong> </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!--Sprog og læs op sektion-->
+
+        <section id="container-sprog-laes-op">
+
+            <div>
+                <label class="visually-hidden" for="sprog">Sprog</label>
+                    <select id="sprog" name="select">
+                        <option value="0" selected disabled>Vælg sprog</option>
+                        <option value="1">Dansk</option>
+                        <option value="2">Engelsk</option>
+                    </select>
+                <img class="ikon-sprog-laes-op" src="img/sporg-ikon.svg" alt="">
+            </div>
+            
+            <div > <!--Display flex-->
+                <button id="readBtn" class="laes-op">Læs op</button>
+                <img class="ikon-sprog-laes-op" src="img/ikon-laes-op.svg" alt="">
+            </div>
+                
+        </section>
+
+        <h1><strong>Kontakt</strong></h1>
+        <div class="baggrundsbillede"></div>
+            <!---Sektion 1: Telefon--->
+            <section class="container-kontakt-row">
+
+                <div>
+                    <img id="ikon-telefon" class="ikon-kontakt" src="img/ikon-telefon.svg" alt="">
+                </div>
+
+                <div>
+                    <h2><strong>Ring til os på</strong></h2>
+
+                    <h2 id="telefonnummer">77889900</h2>
+
+                    <h3> <strong>Telefon åbningstider:</strong></h3>
+
+                    <p>Mandag-fredag kl 10-14.</p>
+                </div>
+
+            </section>
+
+
+            <!---Sektion 2: Adresse--->
+            <section class="container-kontakt-row">
+
+                <div>
+                    <img id="ikon-navigation" class="ikon-kontakt" src="img/ikon-navigation.svg" alt="">
+                </div>
+
+                <div>
+                    <h2><strong>Find os her</strong></h2>
+
+                    <h3> <strong>Adresse:</strong></h3>
+
+                    <p>Grønvej 35, 9000 Aalborg.</p>
+                </div>
+                
+
+            </section>
+
+
+        <!---Sektion 3: Mail--->
+        <section class="container-kontakt-row">
+
+            <div>
+                <img id="ikon-mail" class="ikon-kontakt" src="img/ikon-mail.svg" alt="">
+            </div>
+
+            <div>
+                <h2><strong>Skriv os en mail</strong></h2>
+
+                <h3> <strong>Mail:</strong></h3>
+
+                <p>grønhverdag@gmail.com</p>
+            </div>
+
+
+        </section>
+
+
+        <!---Sektion 4: Kontaktformula--->
+        <section>
+            
+            <h2 id="kontakt-h2-sektion-4"> <strong>Kontakt os nemt via nedenstående kontaktformular</strong></h2>
+
+            <section class="kontaktform">
+
+                <h3><strong>Kontaktformular</strong></h3>
+            
+                <form>
+                    <label class="visually-hidden" for="navn">Navn</label> <!--'for' knyttes til <input> med id af samme navn -->
+                    <input id="navn" type="text" placeholder="Navn">
+                    
+                    <label class="visually-hidden" for="adresse">Adresse</label><!--class="visually-hidden" kan bruges når man ønsker at bruge placeholder i input istedet for label, men stadig ønsker at have en tilgængelig mulighed som kan læses af en skærmlæser-->
+                    <input id="adresse" type="text" placeholder="Adresse">
+                    
+                    <label class="visually-hidden" for="telefon">Telefonnummer</label>
+                    <input id="telefon" type="tel" placeholder="Telefonnummer">
+                    
+                    <label class="visually-hidden" for="mail">E-mail</label>
+                    <input id="mail" type="email" placeholder="E-mail" required>
+
+                    <div class="custom-select">
+                        <label for="region">Region</label>
+                        <select id="region" name="select">
+                            <option value="0" selected disabled>Vælg region</option> <!--Denne gør at der ikke autovælges en region for brugeren-->
+                            <option value="1">Syddanmark</option>
+                            <option value="2">Sjælland</option>
+                            <option value="3">Hovedstaden</option>
+                            <option value="4">Nordjylland</option>
+                            <option value="5">Midtjylland</option>
+                        </select>
+                    </div>
+
+                    <label class="visually-hidden" for="besked">Besked</label>
+                    <textarea name="besked" id="besked" placeholder="Besked" rows="8" cols="60"></textarea> <!--Textarea giver mulighed for at skrive en større besked. Størrelse defineres ved brug af rows og cols-->	
+                        
+                    <fieldset> <!-- <fieldset> grupperer relaterede elementer i en form. Den tilføjer endvidere en streg rundt om de relaterede elementer. <legend> definere en titel/caption for en fieldsetgruppe-->
+                        <legend>Må vi kontakte dig på din telefon?</legend>
+                        <!--radiobutton skal have samme 'name' for at der kun kan vælges en knap og denne kan ses som værende en gruppe-->
+                        <input id="ja" type="radio" value="ja" name="kontaktes">
+                        <label for="ja">Ja</label>
+                        
+                        <input id="nej" type="radio" value="nej" name="kontaktes">
+                        <label for="nej">Nej</label>
+                    </fieldset>
+                        
+                    <input type="submit" name="submit" value="SEND">
+                
+                </form>
+
+            </section>
+
+        </section>
+
+        <div id="footer-layout"></div>
+
+
+    </main>
+
+
+<!--Footer-->
+
+    <footer>
+
+        <h1 id="firma-navn">GRØN HVERDAG</h1>
+
+        <div class="footer-knapper">
+
+            <button> 
+                <a id="footer-knap-kontakt" href="kontakt.html">Kontakt</a>
+            </button>
+
+            <button>Om os</button>
+
+        </div>
+
+        <!--SOME-->
+        <div id="container-some">
+            <h3><strong>FØLG OS PÅ</strong></h3>
+
+            <div id="some">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+            
+        </div>
+
+        <div class="footer-nederst">
+
+            <p>© 2025 Grøn Hverdag. Designet af Grøn Hverdag</p>
+            
+        </div>
+
+
+    </footer>
+    
+</body>
+
+
+</html>

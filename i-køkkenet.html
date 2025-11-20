@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I køkkenet</title>
+    <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="https://use.typekit.net/rbw8mms.css">
+    <script src="https://kit.fontawesome.com/1a0dc98370.js" crossorigin="anonymous"></script>
+    <script src="js/navigation.js" defer></script>
+</head>
+
+
+<body>
+
+
+<!--Header-->
+
+    <header>
+
+        <!-- Logo -->
+
+        <a href="index.html">
+            <img src="img/logo.png" alt="">
+        </a>
+
+        <!--Websidenavn-->
+            <h1 id="firma-navn">GRØN HVERDAG</h1>
+
+        <!-- Navigation -->
+            <nav>
+                <ul>
+                     <li><a href="index.html">Forside</a></li>
+                     <br>
+                     <li><a href="#">Kategorier</a></li>
+                     <br>
+                     <li><a href="i-køkkenet.html">I køkkenet</a></li>
+                     <br>
+                     <li><a href="#">Om os</a></li>
+                     <br>
+                     <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <button id="bars">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+
+    </header>
+
+
+<!--Main-->
+
+    <main id="side-i-kokkenet">
+
+        <!---Navigation hvilken side man er på--->
+        <nav>
+            <ul>
+                <li>
+                    <a href="index.html">Forside</a>
+                    /
+                    <a href="i-køkkenet.html"> <strong>I køkkenet</strong> </a>
+                </li>
+            </ul>
+        </nav>
+
+
+        <!--Hero-billede-->
+        <div class="container-hero">
+            <img id="hero-kokken" src="img/hero-kokken.jpg" alt="">
+        </div>
+
+
+        <!--Sprog og læs op sektion-->
+
+        <section id="container-sprog-laes-op">
+
+            <div>
+                <label class="visually-hidden" for="sprog">Sprog</label>
+                    <select id="sprog" name="select">
+                        <option value="0" selected disabled>Vælg sprog</option>
+                        <option value="1">Dansk</option>
+                        <option value="2">Engelsk</option>
+                    </select>
+                <img class="ikon-sprog-laes-op" src="img/sporg-ikon.svg" alt="">
+            </div>
+            
+            <div > <!--Display flex-->
+                <button id="readBtn" class="laes-op">Læs op</button>
+                <img class="ikon-sprog-laes-op" src="img/ikon-laes-op.svg" alt="">
+            </div>
+                
+        </section>
+
+
+        <!---Første sektion: Øverst tekst og cta-kanpper--->
+
+        <section class="grid">
+
+            <div>
+                <h1> <strong>I KØKKENET</strong> </h1>
+
+                <p>Grøn mad behøver ikke at være kedeligt og besværligt, tværdimod det modsatte. Nedenfor finder du tips og tricks til nemt, at få mere grønt i køkkenet, mens du gør planeten og pengepungen en tjeneste.</p>
+            </div>
+
+            <div class="container-cta-gron-row">
+
+                <button class="item-cta-gron"> Lækre grønne <br> opskrifter</button>
+                
+                <button class="item-cta-gron">Stop <br> madspild</button>
+                
+                <button class="item-cta-gron">Diy <br> rengøring</button>
+
+            </div>
+
+        </section>
+
+
+        <!---Anden sektion: Lækre grønne opskrifter--->
+
+        <div class="overst"></div>
+
+        <section>
+
+            <div class="grid">
+
+                <h2><strong>Lækre grønne opskifter</strong></h2>
+
+                <p>En let oversigt lige ved hånden. Nedenfor finder du links til lige den oversigt du søger.</p>
+
+                <div id="container-ret">
+                    <img src="img/ret.jpg" alt="">
+                </div>
+
+                <div class="container-cta-gron-column">
+
+                    <button class="item-cta-gron"> Budget venligt</button>
+                    
+                    <button class="item-cta-gron">Nemt og hurtigt</button>
+                    
+                    <button class="item-cta-gron">Når det skal være ekstra</button>
+
+                </div>
+            
+            </div>
+
+            <div id="container-billederakke-retter" class="container-billederaekke">
+                <img src="img/opskrift-1.jpg" alt="">
+                <img src="img/opskift-2.jpg" alt="">
+                <img src="img/opskrift-3.jpg" alt="">
+            </div>
+
+        </section>
+
+        <div class="nederst"></div>
+
+
+        <!---Sektion 4: Stop madspild--->
+
+        <div class="overst"></div>
+
+        <section>
+
+            <div class="grid-kokken-video">
+                <div>
+                    
+                    <h2><strong>Stop madspild</strong></h2>
+
+                    <p class="center">Og spar penge samtidig</p>
+
+                </div>
+
+                <div class="container-cta-gron-column">
+
+                    <button class="item-cta-gron"> Opbevaring</button>
+
+                    <button class="item-cta-gron">Hjemmelavet fond fra rester</button>
+                    
+                    <button class="item-cta-gron">Konservering</button>
+
+                </div>
+            </div>
+
+
+            <!---Undersektion: Opbevaring--->
+
+            <section>
+
+                <h3><strong>Opbevaring</strong></h3>
+
+                <div class="grid-kokken-video">
+
+                        <div class="container-billederaekke">
+                            <img src="img/opbevaring-1.jpg" alt="">
+                            <img src="img/opbevaring-2.jpg" alt="">
+                            <img src="img/opbevaring-3.jpg" alt="">
+                        </div>
+
+                        <div>
+                        <p>Med den korrekte opbevaring holdes dine fødevarer friske i længere tid. Nedenfor har vi lavet en nem videoguide med tips, til den optimale opbevaring fødevarer. </p>
+
+                        <h4><strong>Videoguide til opbevaring.</strong></h4>
+                            <div class="container-video">
+                                <video class=video-kokken controls>
+                                    <source src="video/opbevaring/opbevaring.mp4" type="video/mp4">
+                                    <track src="video/opbevaring/opbevaring-danske-undertekster_edited.vtt" kind="subtitles" srclang="da" label="Dansk" default>
+                                    <track src="video/opbevaring/opbevaring-engelske-undertekster_edited.vtt" subtitles" srclang="en" label="English">
+                                </video>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <p id="bonustip"><strong>Bonus tip!</strong> <br> Der er mange fødevarer der kan bruges trods de er løbet over dato, hvis de er mærket "bedst før". Ved disse kan du bruge syn, lugt og konsistens princippet. </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!---Undersektion: Hjemmelavet fond fra rester--->
+
+            <section>
+                
+                <h3><strong>Hjemmelavet fond fra rester</strong></h3>
+            
+                <div class="grid-kokken-video">
+
+                        <div class="container-billederaekke">
+                            <img id="fond-1" class="img-fond" src="img/fond-1.jpg" alt="">
+                            <img id="fond-2" class="img-fond" src="img/fon-2.jpg" alt="">
+                        </div>
+                    
+                    <div>
+                        <p>Gem dine skraller, og gør din pengepung og miljøet en tjeneste. Nedenfor diner du en hurtig guide til hvordan, du nemt kan lave fond af dine rester.</p>
+
+                        <h4><strong>Videoguide til hjemmelavet fond af rester.</strong></h4>
+
+                        <div class="container-video">
+                            <video class=video-kokken controls>
+                                <source src="video/fond/fond.mp4" type="video/mp4">
+                                <track src="video/fond/fond-danske-undertekster_edited.vtt" kind="subtitles" srclang="da" label="Dansk" default>
+                                <track src="video/fond/fond-engelske-undertekster_edited.vtt" subtitles" srclang="en" label="English">
+                            </video>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!---Undersektion: Konservering--->
+
+            <section>
+
+                <h3>Konservering</h3>
+
+                <div class="grid-kokken-video">
+
+                    <div>
+                        <img id="img-konservering" src="img/konsevering.jpg" alt="">
+                    </div>
+                    
+                    <div>
+                        <p>Nedenfor findes en hurtig guide til, hvordan du nemt kan konservere dine grønsager, så du let kan bruge dem hele året.  </p>
+
+                        <h4>Video guide til konservering</h4>
+
+                        <div class="container-video">
+                            <video class=video-kokken controls>
+                                <source src="video/konservering/konservering.mp4" type="video/mp4">
+                                <track src="video/konservering/konservering-danske-undertekster.vtt" kind="subtitles" srclang="da" label="Dansk" default>
+                                <track src="video/konservering/konservering-engelske-undertekster.vtt" subtitles" srclang="en" label="English">
+                            </video>
+                        </div>
+                    </div>
+
+                </div>
+                
+            </section>
+
+        </section>
+
+        <div class="nederst"></div>
+
+
+        <!---Sektion 5: DIY rengøring--->
+
+        <div class="overst"></div>
+
+        <section>
+
+            <h2><strong>DIY rengøring</strong></h2>
+
+            <div class="grid-kokken-video">
+                <div>
+                    <img id="img-rengoring" src="img/rengøring.jpg" alt="">
+                </div>
+
+                <div>
+                    <p>Nedenfor er en hurtig guide til, hvordan du let kan lave din egen rengæringsmiddel med naturlige ingredienser og uden kemikalier.</p>
+
+                    <h4>Videoguide til DIY rengøringprodukt</h4>
+
+                    <div class="container-video">
+                        <video class=video-kokken controls>
+                            <source src="video/diy-rengoring-video/diy-rengoring.mp4" type="video/mp4">
+                            <track src="video/diy-rengoring-video/diy-rengoring-danske-undertekster_edited.vtt" kind="subtitles" srclang="da" label="Dansk" default>
+                            <track src="video/diy-rengoring-video/diy-rengoring-engelske-undertekster_edited.vtt"subtitles" srclang="en" label="English">
+                        </video>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <div class="nederst"></div>
+
+        <div id="footer-layout"></div>
+
+
+    </main>
+
+
+<!--Footer-->
+
+    <footer>
+
+        <h1 id="firma-navn">GRØN HVERDAG</h1>
+
+        <div class="footer-knapper">
+
+            <button> 
+                <a id="footer-knap-kontakt" href="kontakt.html">Kontakt</a>
+            </button>
+
+            <button>Om os</button>
+
+        </div>
+
+        <!--SOME-->
+        <div id="container-some">
+            <h3><strong>FØLG OS PÅ</strong></h3>
+
+            <div id="some">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+            
+        </div>
+
+        <div class="footer-nederst">
+
+            <p>© 2025 Grøn Hverdag. Designet af Grøn Hverdag</p>
+            
+        </div>
+
+
+    </footer>
+    
+</body>
+
+
+</html>
